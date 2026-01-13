@@ -25,10 +25,10 @@ return [
     'application_path' => 'app/Modules',
     'application_namespace' => 'App\Modules',
     'application_objects' => [
-    'controller',
-    'request',
-    'middleware',
-],
+        'controller',
+        'request',
+        'middleware',
+    ],
 
     /*
     |--------------------------------------------------------------------------
@@ -44,9 +44,8 @@ return [
     'layers' => [
         'src/Infrastructure',
         'src/Integrations',
-        'src/Support'
+        'src/Support',
     ],
-
 
     /*
     |--------------------------------------------------------------------------
@@ -58,37 +57,37 @@ return [
     |
     */
     'namespaces' => [
-    'model' => 'Models',
-    'data_transfer_object' => 'Data',
-    'view_model' => 'ViewModels',
-    'value_object' => 'ValueObjects',
-    'action' => 'Actions',
-    'cast' => 'Casts',
-    'class' => 'Class',
-    'channel' => 'Channels',
-    'command' => 'Commands',
-    'controller' => 'Controllers',
-    'enum' => 'Enums',
-    'event' => 'Events',
-    'exception' => 'Exceptions',
-    'factory' => 'Database\Factories',
-    'interface' => 'Interfaces',
-    'job' => 'Jobs',
-    'listener' => 'Listeners',
-    'mail' => 'Mail',
-    'middleware' => 'Middleware',
-    'migration' => 'Database\Migrations',
-    'notification' => 'Notifications',
-    'observer' => 'Observers',
-    'policy' => 'Policies',
-    'provider' => 'Providers',
-    'resource' => 'Resources',
-    'request' => 'Requests',
-    'rule' => 'Rules',
-    'scope' => 'Scopes',
-    'seeder' => 'Database\Seeders',
-    'trait' => '',
-],
+        'model' => 'Models',
+        'data_transfer_object' => 'Data',
+        'view_model' => 'ViewModels',
+        'value_object' => 'ValueObjects',
+        'action' => 'Actions',
+        'cast' => 'Casts',
+        'class' => 'Class',
+        'channel' => 'Channels',
+        'command' => 'Commands',
+        'controller' => 'Controllers',
+        'enum' => 'Enums',
+        'event' => 'Events',
+        'exception' => 'Exceptions',
+        'factory' => 'Database\Factories',
+        'interface' => 'Interfaces',
+        'job' => 'Jobs',
+        'listener' => 'Listeners',
+        'mail' => 'Mail',
+        'middleware' => 'Middleware',
+        'migration' => 'Database\Migrations',
+        'notification' => 'Notifications',
+        'observer' => 'Observers',
+        'policy' => 'Policies',
+        'provider' => 'Providers',
+        'resource' => 'Resources',
+        'request' => 'Requests',
+        'rule' => 'Rules',
+        'scope' => 'Scopes',
+        'seeder' => 'Database\Seeders',
+        'trait' => '',
+    ],
 
     /*
     |--------------------------------------------------------------------------
@@ -149,12 +148,12 @@ return [
     |
     */
     'autoload' => [
-    'providers' => true,
-    'commands' => true,
-    'policies' => true,
-    'factories' => true,
-    'migrations' => true,
-],
+        'providers' => true,
+        'commands' => true,
+        'policies' => true,
+        'factories' => true,
+        'migrations' => true,
+    ],
 
     /*
     |--------------------------------------------------------------------------
@@ -172,9 +171,9 @@ return [
     |
     */
     'autoload_ignore' => [
-    'Tests',
-    'Database/Migrations',
-],
+        'Tests',
+        'Database/Migrations',
+    ],
 
     /*
     |--------------------------------------------------------------------------
