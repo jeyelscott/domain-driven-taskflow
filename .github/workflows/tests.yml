@@ -58,3 +58,6 @@ jobs:
 
       - name: Run Code Style Check
         run: ./vendor/bin/pint
+
+      - name: Run PHP Static Analysis
+        run: ./vendor/bin/phpstan analyze
